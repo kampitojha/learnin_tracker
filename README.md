@@ -20,7 +20,7 @@ You can filter topics by category, confidence or "needs revision", and sort them
 
 ## Run it
 
-You need Node.js 20 or newer.
+You need Node.js 20.19.4 or newer.
 
 ```sh
 git clone https://github.com/kampitojha/learnin_tracker.git
